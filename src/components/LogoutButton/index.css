@@ -1,0 +1,9 @@
+/* Write your CSS code here */
+.logout-button {
+  height: 50px;
+  width: 200px;
+  font-size: 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: red;
+}

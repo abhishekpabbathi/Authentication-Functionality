@@ -1,0 +1,10 @@
+/* Write your CSS code here */
+.bg-container-about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.about-head {
+  font-size: 100px;
+}

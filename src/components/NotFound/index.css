@@ -1,0 +1,9 @@
+/* Write your CSS code here */
+.bg-container-notFound {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.not-found-head {
+  font-size: 50px;
+}
